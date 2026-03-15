@@ -1,0 +1,16 @@
+{
+  "name": "正常创建主人",
+  "description": "使用完整有效数据创建主人",
+  "test_data": {
+    "first_name": "Joe",
+    "last_name": "Bloggs",
+    "address": "123 Main Street",
+    "city": "London",
+    "telephone": "1316761638"
+  },
+  "expected": {
+    "success": true,
+    "url_contains": "/owners/",
+    "page_contains": "Joe Bloggs"
+  }
+}
