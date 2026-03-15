@@ -1,0 +1,13 @@
+[
+  {
+    "name": "为 George 添加一只可爱的小狗",
+    "test_data": {
+      "pet_name": "Buddy",
+      "birth_date": "2023-01-01",
+      "pet_type": "dog"
+    },
+    "expected": {
+      "success": true
+    }
+  }
+]

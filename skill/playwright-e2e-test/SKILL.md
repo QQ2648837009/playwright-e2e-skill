@@ -178,7 +178,10 @@ mvn test -Pe2e -Dtest="e2e.tests.owner.*"
 |------|------|
 | `CreateOwnerPage.java` | 录入表单类 Page Object 案例 |
 | `CreateOwnerE2ETest.java` | 数据驱动测试用例案例 |
-| `create_owner_valid.json` | 数据集案例 |
+| `EditOwnerE2ETest.java` | 编辑表单类案例 (处理动态 ID) |
+| `AddPetE2ETest.java` | 关联对象创建案例 (下拉框/日期选择) |
+| `create_owner_valid.json` | 基础数据集案例 |
+| `find_owners_scenarios.json` | 多场景数据集案例 |
 
 ## 使用流程
 
